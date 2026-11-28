@@ -1,9 +1,6 @@
 # 🎬 Movie Industry Performance Dashboard
 
-**Professional Training I** · B.E. Computer Science and Engineering
-Sathyabama Institute of Science and Technology, Chennai
 
-**Students:** Nihasrika Vijayan (44110534), Nityasri S (44110544) · **Guide:** Dr. M. Selvi
 
 An interactive web dashboard, built with **Python, Pandas, Plotly and Streamlit**, that analyses **5,421 movies (1980–2020)**:
 - box-office revenue by genre and year
